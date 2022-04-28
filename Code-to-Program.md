@@ -17,7 +17,7 @@ while (backtop)
     Console.WriteLine("Tryk på en af tasterne (A/B/C/D/Q)");
 
     Console.SetCursorPosition(2, 6);
-    Console.WriteLine("[A] ms [B] kmt [C] mph [D] knots [Q] Quit");
+    Console.WriteLine("[A] m/s [B] km/t [C] mph [D] knots [Q] Quit");
 
     Console.SetCursorPosition(4, 8);
     Console.Write("Vælg funktion: ");
