@@ -11,7 +11,7 @@ while (backtop)
     ConsoleKeyInfo Cho;
 
     Console.SetCursorPosition(2, 2);
-    Console.WriteLine("hvorforen Vindhastighedskonverter vil du gerne convertere");
+    Console.WriteLine("hvorfor en Vindhastighedskonverter vil du gerne convertere");
 
     Console.SetCursorPosition(2, 4);
     Console.WriteLine("Tryk på en af tasterne (A/B/C/D/Q)");
@@ -33,6 +33,7 @@ while (backtop)
         Console.Write("--->: ");
         ms = Convert.ToDouble(Console.ReadLine());
 
+        //Har lavet mathematicen så hvis du trykker på m/s så hvis du siger 71 så ville du komme i km/t
         totalkmt = ms * 3.6;
         totalmph = ms * 2.24;
         totalknots = ms * 1.94;
@@ -88,7 +89,7 @@ while (backtop)
         if (Cho2.Key == ConsoleKey.B)
         {
             Console.WriteLine();
-            Console.WriteLine("km/t to mp/h: {0}", totalmph);
+            Console.WriteLine("km/t to mph: {0}", totalmph);
             Console.ReadKey();
         }
         if (Cho2.Key == ConsoleKey.C)
@@ -96,7 +97,7 @@ while (backtop)
             Console.WriteLine();
             Console.WriteLine("km/t to knots: {0}", totalknots);
             Console.ReadKey();
-        }       
+        }
     }
     if (Cho.Key == ConsoleKey.C)
     {
@@ -119,19 +120,19 @@ while (backtop)
         if (Cho3.Key == ConsoleKey.A)
         {
             Console.WriteLine();
-            Console.WriteLine("mp/h to km/t: {0}", totalkmt);
+            Console.WriteLine("mph to km/t: {0}", totalkmt);
             Console.ReadKey();
         }
         if (Cho3.Key == ConsoleKey.B)
         {
             Console.WriteLine();
-            Console.WriteLine("m/s to m/s: {0}", totalms);
+            Console.WriteLine("mph to m/s: {0}", totalms);
             Console.ReadKey();
         }
         if (Cho3.Key == ConsoleKey.C)
         {
             Console.WriteLine();
-            Console.WriteLine("m/s to knots: {0}", totalknots);
+            Console.WriteLine("mph to knots: {0}", totalknots);
             Console.ReadKey();
         }
     }
@@ -156,21 +157,21 @@ while (backtop)
         if (Cho4.Key == ConsoleKey.A)
         {
             Console.WriteLine();
-            Console.WriteLine("m/s to km/t: {0}", totalkmt);
+            Console.WriteLine("knots to km/t: {0}", totalkmt);
             Console.ReadKey();
         }
         if (Cho4.Key == ConsoleKey.B)
         {
             Console.WriteLine();
-            Console.WriteLine("m/s to mp/h: {0}", totalmph);
+            Console.WriteLine("knots to mph: {0}", totalmph);
             Console.ReadKey();
         }
         if (Cho4.Key == ConsoleKey.C)
         {
             Console.WriteLine();
-            Console.WriteLine("m/s to m/s: {0}", totalms);
+            Console.WriteLine("knots to m/s: {0}", totalms);
             Console.ReadKey();
-        }        
+        }
     }
     if (Cho.Key == ConsoleKey.Q)
     {
