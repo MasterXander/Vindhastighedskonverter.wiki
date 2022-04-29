@@ -1,9 +1,9 @@
-### Welcome to the Vindhastighedskonverter wiki!
+## Welcome to the Vindhastighedskonverter wiki!
 
-## My Version
+### My Version
 
 Link: [Code_to_Program](https://github.com/MasterXander/Vindhastighedskonverter/wiki/Code-to-Program)
 
-## Group version
+### Group version
 
 Link: 
