@@ -6,4 +6,8 @@ Link: [Code_to_Program](https://github.com/MasterXander/Vindhastighedskonverter/
 
 ### Group version
 
-Link: 
+Link: [Program](https://github.com/MasterXander/Vindhastighedskonverter/wiki/Program)
+
+Link: [Menu](https://github.com/MasterXander/Vindhastighedskonverter/wiki/Menu)
+
+Link: [Formler](https://github.com/MasterXander/Vindhastighedskonverter/wiki/Formler)
